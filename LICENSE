@@ -1,21 +1,60 @@
-MIT License
+# Sphe's Proprietary License (SPL)
 
-Copyright (c) 2023 Judy Gab
+**Copyright (c) 2026 Sphelele. All rights reserved.**
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+## 1. Ownership
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+This software, including its source code, documentation, design, and associated materials, is the intellectual property of Sphelele, unless otherwise stated.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+## 2. Public Access
+
+The source code is publicly accessible for viewing, inspection, and educational purposes.
+
+Making this software publicly available does not grant any license or additional rights to use, reproduce, modify, or distribute it.
+
+## 3. Restrictions
+
+No person, organization, or entity may, without obtaining prior written permission from the copyright holder:
+
+- Copy or reproduce the software or substantial portions of its source code.
+- Modify, adapt, or create derivative works based on the software.
+- Distribute, redistribute, publish, or sublicense the software or its source code.
+- Incorporate the software or portions of its source code into other projects.
+- Use the software or its source code for commercial purposes.
+- Claim ownership or authorship of the original software or its components.
+
+## 4. Permission Requests
+
+Permission for any activity restricted under this license must be requested directly from the copyright holder and granted in writing before the intended activity takes place.
+
+Permission may be granted or denied at the sole discretion of the copyright holder. Any permission granted may be subject to additional conditions.
+
+## 5. Third-Party Materials
+
+Materials, libraries, dependencies, assets, and components belonging to third parties are not necessarily covered by this license.
+
+Their respective owners and licenses retain authority over their use and distribution.
+
+## 6. No Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+THE COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THIS SOFTWARE, TO THE EXTENT PERMITTED BY APPLICABLE LAW.
+
+## 7. License Termination
+
+Any rights granted through written permission may be terminated in accordance with the conditions of that permission and applicable law.
+
+Unauthorized use does not grant the user any rights under this license.
+
+## 8. Contact
+
+For licensing inquiries, permissions, or questions regarding the use of this software, contact the copyright holder directly.
+
+email: phillgaxsphe@gmail.com
+
+**Sphe's Proprietary License (SPL)**
+
+Copyright (c) 2026 Sphelele.
+
+All rights reserved.

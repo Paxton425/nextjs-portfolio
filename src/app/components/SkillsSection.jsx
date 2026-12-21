@@ -53,9 +53,9 @@ const SKILLS_DATA = [
     icon: "⚙️",
     skills: [
       { name: "Java (Core)", level: 90 },
+      { name: "Java(Spring boot)", level: 80 },
       { name: "Node.js", level: 60 },
-      { name: "C# .NET Core MVC", level: 70 },
-      { name: "PHP (Laravel)", level: 50 },
+      { name: "Next.js", level: 70 },
     ],
   },
   {
@@ -65,7 +65,7 @@ const SKILLS_DATA = [
       { name: "SQL (MySQL/Server)", level: 75 },
       { name: "MongoDB", level: 65 },
       { name: "Git / Version Control", level: 80 },
-      { name: "Oracle Technologies", level: 65 },
+      { name: "Oracle Cloud", level: 65 },
       { name: "REST APIs", level: 85 },
     ],
   },

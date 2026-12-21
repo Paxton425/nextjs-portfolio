@@ -19,7 +19,7 @@ const achievementsList = [
   },
   {
     metric: "Certificates",
-    value: "4",
+    value: "3",
   },
   {
     metric: "Years",

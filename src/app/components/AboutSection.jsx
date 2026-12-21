@@ -4,25 +4,19 @@ import Image from "next/image";
 import TabButton from "./TabButton";
 import { AcademicCapIcon } from "@heroicons/react/24/solid";
 
-const TAB_DATA = [
-  {
-    title: "Skills",
-    id: "skills",
-    content: (
+
+const skillsContent = (
       <ul className="grid grid-cols-2 gap-2 list-disc pl-2">
-        <li>JavaScript / React</li>
+        <li>JavaScript / React.js</li>
         <li>Node.js / Next.js</li>
         <li>Java (Core)</li>
         <li>.NET Core (C#)</li>
         <li>SQL</li>
-        <li>PHP (Laravel)</li>
+        <li>Git</li>
       </ul>
-    ),
-  },
-  {
-    title: "Education",
-    id: "education",
-    content: (
+    );
+
+const educationContent = (
   <ul className="list-disc pl-2 space-y-2">
     <li>
       Durban University Of Technology
@@ -50,12 +44,24 @@ const TAB_DATA = [
       </ul>
     </li>
   </ul>
-),
+)
+
+const TAB_DATA = [
+  {
+    title: "Core Skills",
+    id: "skills",
+    content: skillsContent,
+  },
+  {
+    title: "Education",
+    id: "education",
+    content: educationContent,
   },
   {
     title: "Certifications",
     id: "certifications",
     certs: [
+      { name: "Generative AI Certificate", path: "/certs/Generative_AI_Certificate.pdf"},
       { name: "Java Programming For beginners", path: "/certs/Cerificate_Java_Programming_For_Beginners.pdf" },
       { name: "Full-Stack E-commerce Development", path: "/certs/ecommerce-cert.pdf" },
     ],
