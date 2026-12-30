@@ -9,7 +9,7 @@ const Footer = () => {
           <Image src="/images/app_images/favicon.ico" alt="logo" width={32} height={32} className="hover:opacity-80 transition-opacity" />
           <span className="font-bold tracking-tight">Sphelele's Portfolio</span>
         </div>
-        <p className="text-slate-500">&copy; All rights reserved 2026</p>
+        <p className="text-slate-500">&copy; All rights reserved  2026</p>
       </div>
     </footer>
   );

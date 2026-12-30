@@ -52,7 +52,7 @@ const HeroSection = () => {
               Hire Me
             </Link>
             <Link
-              href="/files/Sphelele's Resume.pdf" 
+              href="/files/Resume.pdf" 
               className="p-[2px] inline-block w-full sm:w-fit rounded-full bg-gradient-to-br from-blue-500 to-pink-500 mt-0"
             >
               <span className="block bg-[#121212] hover:bg-slate-800 rounded-full px-5 py-3 text-center text-white">
